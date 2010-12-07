@@ -16,3 +16,4 @@ NEAT roadmap:
 
 3. Provide a way of conveniently reading in line lists
 4. Work out good ways of providing the output
+5. Apply code, write papers, get jobs
