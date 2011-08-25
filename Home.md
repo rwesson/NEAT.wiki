@@ -2,18 +2,19 @@ NEAT roadmap:
 
 1. include extinction laws from
 
-     a) Cardelli, Clayton & Mathis 1989
+     <s>a) Cardelli, Clayton & Mathis 1989</s>
 
-     b) Howarth 1983 for LMC
+     <s>b) Howarth 1983 for LMC</s>
 
-     c) Prevot et al 1984 for SMC
+     <s>c) Prevot et al 1984 for SMC</s>
 
 2. develop ICFs
 
-     a) complete KB94
+     <s>a) complete KB94</s>
 
      b) include an HII region ICF scheme
 
 3. Provide a way of conveniently reading in line lists
 4. Work out good ways of providing the output
-5. Apply code, write papers, get jobs
+5. Read in all atomic data before first iteration, then read from arrays instead of files during calculations
+6. Apply code, write papers, get jobs
