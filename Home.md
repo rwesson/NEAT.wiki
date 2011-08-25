@@ -17,4 +17,5 @@ NEAT roadmap:
 3. Provide a way of conveniently reading in line lists
 4. Work out good ways of providing the output
 5. Read in all atomic data before first iteration, then read from arrays instead of files during calculations
-6. Apply code, write papers, get jobs
+6. Write documentation
+7. Apply code, write papers, get jobs
