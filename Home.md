@@ -1,21 +1,15 @@
 NEAT roadmap:
 
-1. include extinction laws from
+Tasks:
 
-     <s>a) Cardelli, Clayton & Mathis 1989</s>
-
-     <s>b) Howarth 1983 for LMC</s>
-
-     <s>c) Prevot et al 1984 for SMC</s>
-
-2. develop ICFs
-
-     <s>a) complete KB94</s>
-
-     b) include an HII region ICF scheme
-
-3. Provide a way of conveniently reading in line lists
-4. Work out good ways of providing the output
-5. Read in all atomic data before first iteration, then read from arrays instead of files during calculations
-6. Write documentation
-7. Apply code, write papers, get jobs
+1. Read in all atomic data before first iteration, then read from arrays instead of files during calculations. (PS)
+2. Parallelise (PS)
+3. CUDA version (PS)
+4. develop ICFs: include an HII region ICF scheme, incorporate latest work on ICFs (Goncalves et al in preparation)
+5. Provide a way of conveniently reading in line lists
+6. Work out good ways of providing the output - binning routines
+7. Remove all hard-coding of atomic data and reddening laws (RW)
+8. Include all useful IR and UV lines (RW)
+9. Extensive testing on as many line lists as possible (RW, PS, DS)
+10. Write documentation (RW, PS, DS)
+11. Write paper (RW, DS, PS)
