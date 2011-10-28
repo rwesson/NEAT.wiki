@@ -12,3 +12,12 @@ Tasks:
 8. Extensive testing on as many line lists as possible (RW, PS, DS)
 9. Write documentation (RW, PS, DS)
 10. Write paper (RW, DS, PS)
+
+Future wishlist
+
+1. Use more helium lines to determine the helium abundance
+2. Simplify the output - either all to terminal or all to file and not a mixture of the two
+3. latex tables of line IDs, fluxes, abundances
+4. perhaps a separate program to set the wavelengths.  Easy enough for shallow line lists but potentially a headache for deep ones
+5. some sort of automatic treatment of uncertainties for runs>1, instead of or as well as giving the user all the raw results.
+6. input switches so user can set their own c(Hb), Te and ne.
