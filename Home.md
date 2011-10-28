@@ -21,3 +21,4 @@ Future wishlist
 4. perhaps a separate program to set the wavelengths.  Easy enough for shallow line lists but potentially a headache for deep ones
 5. some sort of automatic treatment of uncertainties for runs>1, instead of or as well as giving the user all the raw results.
 6. input switches so user can set their own c(Hb), Te and ne.
+7. calculate density from high-order Balmer lines
