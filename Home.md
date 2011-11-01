@@ -23,3 +23,4 @@ Future wishlist
 6. input switches so user can set their own c(Hb), Te and ne.
 7. calculate density from high-order Balmer lines
 8. correct CEL diagnostics for recombination contribution.  Start by assuming average PN abundances, later on consider doing it iteratively.
+9. simplify diagnostic_equib and abundance_equib into one file as all the subroutines are common to both.
