@@ -1,22 +1,36 @@
 NEAT roadmap:
 
-Tasks:
+Immediate concerns (by end of Nov?):
 
-1. Read in all atomic data before first iteration, then read from arrays instead of files during calculations. (PS)
-2. Parallelise (PS)
-3. CUDA version (PS)
-4. develop ICFs: include an HII region ICF scheme, incorporate latest work on ICFs (Goncalves et al in preparation)
-5. Provide a way of conveniently reading in line lists
-6. Work out good ways of providing the output - binning routines
-7. Remove all hard-coding of atomic data (after 1 is implemented) (RW)
-8. Extensive testing on as many line lists as possible (RW, PS, DS)
-9. Write documentation (RW, PS, DS)
-10. Write paper (RW, DS, PS)
+1. test on as many line lists as possible (RW, PS, DS)
+2. fix any bugs that become apparent
+3. freeze development
+4. analyse real data, we can do lots of nebulae and then choose the most illuminating results
+5. analyse mocassin model output
+6. obtain results on:
+  a) effect of methodology, eg by comparing literature results with NEAT results
+  b) effect of zones, by means of hacking the diagnostic bits
+  c) effect of reddening, by using different laws on real and also synthetic data - PS has done a lot
+  d) effect of different atomic data sets - PS has done a lot
+  e) anything else?
+7. write paper (RW, PS, DS)
 
-Future wishlist
+Medium term - after paper is written
 
-1. Use more helium lines to determine the helium abundance
-2. Simplify the output - either all to terminal or all to file and not a mixture of the two
+1. write documentation (RW, PS, DS)
+2. read in all atomic data before first iteration, then read from arrays instead of files during calculations. (PS)
+3. Parallelise (PS)
+4. CUDA version (PS)
+5. develop ICFs: include an HII region ICF scheme, incorporate latest work on ICFs (Goncalves et al in preparation)
+6. Provide a way of conveniently reading in line lists
+7. Work out good ways of providing the output - binning routines (DS?)
+8. Remove all hard-coding of atomic data (after 2 is implemented) (RW)
+9. web page!  logo!
+
+Further work, for whenever we feel like coding.
+
+1. use more helium lines to determine the helium abundance
+2. simplify the output - either all to terminal or all to file and not a mixture of the two
 3. latex tables of line IDs, fluxes, abundances
 4. perhaps a separate program to set the wavelengths.  Easy enough for shallow line lists but potentially a headache for deep ones
 5. some sort of automatic treatment of uncertainties for runs>1, instead of or as well as giving the user all the raw results.
