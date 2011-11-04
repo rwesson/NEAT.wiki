@@ -8,11 +8,11 @@ Immediate concerns (by end of Nov?):
 4. analyse real data, we can do lots of nebulae and then choose the most illuminating results
 5. analyse mocassin model output
 6. obtain results on:
-  a) effect of methodology, eg by comparing literature results with NEAT results
-  b) effect of zones, by means of hacking the diagnostic bits
-  c) effect of reddening, by using different laws on real and also synthetic data - PS has done a lot
-  d) effect of different atomic data sets - PS has done a lot
-  e) anything else?
+  * effect of methodology, eg by comparing literature results with NEAT results
+  * effect of zones, by means of hacking the diagnostic bits
+  * effect of reddening, by using different laws on real and also synthetic data - PS has done a lot
+  * effect of different atomic data sets - PS has done a lot
+  * anything else?
 7. write paper (RW, PS, DS)
 
 Medium term - after paper is written
