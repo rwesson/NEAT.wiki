@@ -25,7 +25,8 @@ Medium term - after paper is written
 6. Provide a way of conveniently reading in line lists
 7. Work out good ways of providing the output - binning routines (DS?)
 8. Remove all hard-coding of atomic data (after 2 is implemented) (RW)
-9. web page!  logo!
+9. output to indicate which lines were used in the analysis and which were ignored
+10. web page!  logo!
 
 Further work, for whenever we feel like coding.
 
