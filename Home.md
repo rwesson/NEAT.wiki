@@ -39,3 +39,4 @@ Further work, for whenever we feel like coding.
 7. calculate density from high-order Balmer lines
 8. correct CEL diagnostics for recombination contribution.  Start by assuming average PN abundances, later on consider doing it iteratively.
 9. simplify diagnostic_equib and abundance_equib into one file as all the subroutines are common to both.
+10. simplify dereddening routines, the pre-loop version can be disposed of and a different call to the loop version used instead
