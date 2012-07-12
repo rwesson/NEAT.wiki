@@ -1,3 +1,3 @@
 http://www.sc.eso.org/~rwesson/codes/neat/
 
-[Paper Ideas](paper-ideas)
+[Paper Ideas](wiki/paper-ideas)
