@@ -8,13 +8,13 @@ How do the uncertainties on line measurements vary with different tools for meas
 
 ### Ways to measure lines
 
-*IRAF 
-*PyRAF
-*ESO/MIDAS
-*DIPSO
-*Other Starlink?
-*IDL
-*IDL/PAN?
+* IRAF 
+* PyRAF
+* ESO/MIDAS
+* DIPSO
+* Other Starlink?
+* IDL
+* IDL/PAN?
 
 
 _Pros: Easy, interesting, uses the word **meta**._
