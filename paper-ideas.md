@@ -6,6 +6,17 @@
 
 How do the uncertainties on line measurements vary with different tools for measuring them? E.g. Dipso, IRAF, MIDAS.. Possibly make some kind of baseline model fit in scipy to compare them all to? What is the correct way of doing it?
 
+### Ways to measure lines
+
+IRAF
+PyRAF
+ESO/MIDAS
+DIPSO
+Other Starlink?
+IDL
+IDL/PAN?
+
+
 _Pros: Easy, interesting, uses the word **meta**._
 
 _Cons: what is correct? Quantifying the differences is not necessarily going to be enough..__
