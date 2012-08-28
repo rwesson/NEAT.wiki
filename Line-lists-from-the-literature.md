@@ -1,5 +1,5 @@
 Links to papers of observations where people quote their uncertainties, for analysis in NEAT paper II:
-So far, 16 planetary nebula line lists and 9 HII region line lists
+So far, 16 planetary nebula line lists and 136 HII region line lists
 
 # Planetary nebulae
 
@@ -19,3 +19,9 @@ http://onlinelibrary.wiley.com/doi/10.1111/j.1365-2966.2010.17991.x/full
 
 Two SMC HII regions, Peña-Guerrero et al (4 line lists, 3 positions for one of the nebulae)
 http://iopscience.iop.org/0004-637X/746/2/115/fulltext/
+
+45 metal poor extragalactic HII regions, Izotov and Thuan 1998
+http://iopscience.iop.org/0004-637X/602/1/200/fulltext/
+
+82 metal poor extragalactic HII regions, Izotov and Thuan 2004:
+http://iopscience.iop.org/0004-637X/500/1/188/fulltext/
