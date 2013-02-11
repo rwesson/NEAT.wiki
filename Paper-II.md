@@ -28,3 +28,9 @@ Kind of conclusions we might draw
 ---------------------------------
 
 We might be able to say which factors introduce the largest systematic uncertainty into abundance determinations.  For example, maybe the choice of reddening law can result in statistically significant differences in derived abundances, while the choice of helium atomic data does not.  This would be extremely useful for nebular people to know.
+
+Github wikis seem incredibly stupid and provide an entirely useless "add image" button that does nothing.  So here's a link to a highly preliminary figure that might in some sense resemble a way to present our data meaningfully.
+
+http://zuserver2.star.ucl.ac.uk/~rwesson/neatplot.png
+
+I did a test run for NGC 6543, using all combinations of 5 reddening laws, 2 He atomic datasets and 2 ICFs.  This only shows the results for one reddening law.  Four separate He/H probability distributions are shown, with the distribution of all results also shown.  I don't really know what the summed distribution of all results really means, but possibly we could say that its standard deviation (about 30% larger in this case than the individual ones) is some kind of estimate of a truer uncertainty than the statistical uncertainties alone.
