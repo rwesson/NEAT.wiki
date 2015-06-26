@@ -1,4 +1,4 @@
-http://www.sc.eso.org/~rwesson/codes/neat/
+http://www.nebulousresearch.org/codes/neat/
 
 [Line lists from the literature](wiki/line-lists-from-the-literature) for analysis in Paper II
 
